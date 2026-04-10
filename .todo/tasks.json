@@ -1,0 +1,37 @@
+[
+  {
+    "id": "TASK_1",
+    "priority": "HIGH",
+    "tags": [],
+    "title": "COMMITAR BUSCACEP AMANHÃ",
+    "description": "commitar amanhã",
+    "status": "TODO",
+    "date": {
+      "date": {
+        "year": 2026,
+        "month": 4,
+        "day": 8
+      },
+      "time": {
+        "hour": 21,
+        "minute": 5,
+        "second": 9,
+        "nano": 890506100
+      }
+    },
+    "dueDate": {
+      "date": {
+        "year": 2026,
+        "month": 4,
+        "day": 9
+      },
+      "time": {
+        "hour": 13,
+        "minute": 0,
+        "second": 0,
+        "nano": 0
+      }
+    },
+    "isImported": false
+  }
+]
